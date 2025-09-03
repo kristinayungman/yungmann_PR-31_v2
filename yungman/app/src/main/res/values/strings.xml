@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Yungman</string>
+    <string name="converter">Конвертер единиц информации</string>
+    |<string name="login">Введите логин</string>
+    <string name="password">Введите пароль</string>
+    <string name="button">Начать</string>
+</resources>
